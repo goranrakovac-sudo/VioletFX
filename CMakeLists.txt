@@ -27,12 +27,11 @@ juce_add_plugin(VioletFX
 
 juce_generate_juce_header(VioletFX)
 
-# Tvoja pozadina i logo: zameni Assets/background.png i Assets/logo.png
-juce_add_binary_data(VioletFXAssets SOURCES Assets/background.png Assets/logo.png)
+juce_add_binary_data(VioletFXAssets SOURCES background.png logo.png)
 
 target_sources(VioletFX PRIVATE
-    Source/PluginProcessor.cpp Source/PluginProcessor.h
-    Source/PluginEditor.cpp Source/PluginEditor.h)
+    PluginProcessor.cpp PluginProcessor.h
+    PluginEditor.cpp PluginEditor.h)
 
 target_compile_definitions(VioletFX PUBLIC
     JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
